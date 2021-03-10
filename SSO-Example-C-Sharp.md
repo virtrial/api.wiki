@@ -40,7 +40,7 @@ protected override SecurityToken BuildToken(string name, string email, string ro
             SecurityAlgorithms.RsaSha1Signature,
             true
         ),
-        audience: "snapmd",
+        audience: "virtrial",
         issuer: "examplehospital"
     );
     return tk421;

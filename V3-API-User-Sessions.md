@@ -37,7 +37,7 @@
 		<tr>
 			<td><strong>userTypeId</strong></td>
 			<td>int</td>
-			<td><em>patient 1, provider (staff) 2, snapmd admin 3</em></td>
+			<td><em>patient 1, provider (staff) 2, virtrial admin 3</em></td>
 		</tr>
 		<tr>
 			<td><strong>email</strong></td>
@@ -52,7 +52,7 @@
 		<tr>
 			<td>interfaceTypeId</td>
 			<td>int</td>
-			<td><em>none 0, patient 1, provider 2, admin 3, snapmdadmin 4</em></td>
+			<td><em>none 0, patient 1, provider 2, admin 3, virtrialadmin 4</em></td>
 		</tr>
 		<tr>
 			<td>deviceId</td>
@@ -210,7 +210,7 @@ ______
 		<tr>
 			<td><strong>userTypeId</strong></td>
 			<td>int</td>
-			<td><em>patient 1, provider (staff) 2, snapmd admin 3</em></td>
+			<td><em>patient 1, provider (staff) 2, virtrial admin 3</em></td>
 		</tr>
 		<tr>
 			<td><strong>email</strong></td>

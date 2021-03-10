@@ -23,7 +23,7 @@ domain = 'example.connectedcare.md'
 with open('private.key', 'rb') as pkFile:
     privateKey = pkFile.read()
 ​
-encodedToken = create_token(email, role, 'examplehealth', 'snapmd', expires, privateKey)
+encodedToken = create_token(email, role, 'examplehealth', 'virtrial', expires, privateKey)
 patientLoginUri = build_login_uri(domain, 'customer', encodedToken)
 
 # generate clinician login URI
@@ -35,6 +35,6 @@ domain = 'example.connectedcare.md'
 with open('private.key', 'rb') as pkFile:
     privateKey = pkFile.read()
 ​
-encodedToken = create_token(email, role, 'examplehealth', 'snapmd', expires, privateKey)
+encodedToken = create_token(email, role, 'examplehealth', 'virtrial', expires, privateKey)
 clinicianLoginUri = build_login_uri(domain, 'clinician', encodedToken)
 ```

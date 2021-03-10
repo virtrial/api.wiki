@@ -4,7 +4,7 @@ The Mobile SSO module is used to ensure that mobile apps can connect to the VirT
 
 ![Mobile SSO diagram](mobileSSO.png)
 
-The mobile application can be launched with the following URL: snapmdconnectedcare://?jwt=xxxxxxx
+The mobile application can be launched with the following URL: virtrialconnectedcare://?jwt=xxxxxxx
 
 # Process
 

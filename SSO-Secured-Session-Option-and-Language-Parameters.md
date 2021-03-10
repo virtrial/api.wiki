@@ -1,4 +1,4 @@
-`https://{your-snapmd-domain}/patient.access?jwt=JWT_TOKEN&op=SECURED_SESSION_OPTION&language=[en|en-GB|es|es-MX]`
+`https://{your-virtrial-domain}/patient.access?jwt=JWT_TOKEN&op=SECURED_SESSION_OPTION&language=[en|en-GB|es|es-MX]`
 
 ### Secured Session Option `op`
 1. You will need a secret key for AES encryption. The key size must be 16bytes. 

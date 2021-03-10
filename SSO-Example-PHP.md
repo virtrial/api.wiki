@@ -30,7 +30,7 @@ $expires = time() + 60; //Expire 60 seconds after issuing
 $domain = 'example.connectedcare.md'; //The domain of the hospital
 ​
 $privateKey = openssl_pkey_get_private('file://' . __DIR__ . '/private.key');
-$token = createToken($email, $role, 'examplehealth', 'snapmd', $expires, $privateKey);
+$token = createToken($email, $role, 'examplehealth', 'virtrial', $expires, $privateKey);
 $patientLoginUri = buildLoginUri($domain, 'customer', $token);
 
 //generate clinicianLoginUri
@@ -40,6 +40,6 @@ $expires = time() + 60; //Expire 60 seconds after issuing
 $domain = 'example.connectedcare.md'; //The domain of the hospital
 ​
 $privateKey = openssl_pkey_get_private('file://' . __DIR__ . '/private.key');
-$token = createToken($email, $role, 'examplehealth', 'snapmd', $expires, $privateKey);
+$token = createToken($email, $role, 'examplehealth', 'virtrial', $expires, $privateKey);
 $clinicianLoginUri = buildLoginUri($domain, 'clinician', $token);
 ```

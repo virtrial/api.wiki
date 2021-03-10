@@ -432,7 +432,7 @@ _Note : When patient enters to waiting room from onDemand consultation, doctor i
 Sample code for client (reference - IdentityServer)
 ![Sample - IdentityServer](Sample-1.png)
 
-In identityserver we have added HTTPGET method `https://snapmd-sso.azurewebsites.net/api/inbound ` to verify the callback details. In this method we do an additional call to get consultation details
+In identityserver we have added HTTPGET method `https://virtrial-sso.azurewebsites.net/api/inbound ` to verify the callback details. In this method we do an additional call to get consultation details
 
 ![sample -postman](Sample-2.png)
 
