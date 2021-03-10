@@ -29,7 +29,7 @@ Common uses for the Patient Management API include listing existing patients, cr
 * Create Patient: __*POST* v2/admin/patients__
 * Create Dependent: __*POST* v2/admin/patient/{patientId}/dependent__
 
-###### Click [here](https://github.com/VirTrial/virtualcare-api-docs/wiki/Patients) for more detailed information on Patient API.
+###### Click [here](https://github.com/virtrial/api/wiki/Patients) for more detailed information on Patient API.
 
 
 ## Staff Management
@@ -76,11 +76,11 @@ Response Code (Success): 200 OK
   "total": 1
 }
 ```
-###### Click [here](https://github.com/VirTrial/virtualcare-api-docs/wiki/Staff-Management) for more detailed information on Staff Management API.
+###### Click [here](https://github.com/virtrial/api/wiki/Staff-Management) for more detailed information on Staff Management API.
 
 
 ### Communicating with the API
 
-When you send requests to the VCM API, you will need to provide your assigned developer ID and API access key to verify your access. These are sent to our API via the headers `X-Developer-Id` and `X-Api-Key`. The values for these are assigned when you sign up for the API program. For most actions, you will also need to send an OAuth 2.0 Bearer token gained by logging in as an authorized user. Click [here](https://github.com/VirTrial/virtualcare-api-docs/wiki/Utility-Calls) for more information on obtaining these tokens. 
+When you send requests to the VCM API, you will need to provide your assigned developer ID and API access key to verify your access. These are sent to our API via the headers `X-Developer-Id` and `X-Api-Key`. The values for these are assigned when you sign up for the API program. For most actions, you will also need to send an OAuth 2.0 Bearer token gained by logging in as an authorized user. Click [here](https://github.com/virtrial/api/wiki/Utility-Calls) for more information on obtaining these tokens. 
 
 *Note:* You will be assigned test keys for our "sandbox" environment initially. This environment allows you to experiment and develop your solution against test data. When you are ready, we will certify your implementation and issue production credentials.
