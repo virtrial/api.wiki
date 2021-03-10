@@ -12,7 +12,7 @@ X-Api-Key:your_api_key
 X-Developer-Id:your_developer_id 
 Authorization:Bearer token_from_token_api
 ```
-&nbsp;&nbsp;&nbsp;[Click here for Sample Response and Annotated Sample Response](https://github.com/VirTrial/virtualcare-api-docs/wiki/Call-Patient-Profile_-Sample-Response-and-Annotated-Sample-Response) 
+&nbsp;&nbsp;&nbsp;[Click here for Sample Response and Annotated Sample Response](https://github.com/virtrial/api/wiki/Call-Patient-Profile_-Sample-Response-and-Annotated-Sample-Response) 
 
 * Prepare updated payload based on existing data
 * Call Patient Profile Update API
