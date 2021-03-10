@@ -44,7 +44,7 @@ class SubjectAddress {
 
 ## RuleTemplates
 
-RuleTemplates are defined by SnapMD staff in the admin area.
+RuleTemplates are defined by VirTrial staff in the admin area.
 
 ```RuleTemplates
 class RuleTemplate {
@@ -73,7 +73,7 @@ OR conditions are applied to the rules, while AND conditions are applied to the 
 
 ## RuleSets
 
-RuleSets are defined by SnapMD staff in the admin area.
+RuleSets are defined by VirTrial staff in the admin area.
 
 ```RuleSets
 class RuleSet {

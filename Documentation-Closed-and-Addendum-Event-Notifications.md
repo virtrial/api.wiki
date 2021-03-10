@@ -9,7 +9,7 @@ Note – If provider did not explicitly close the note (signed) then notificatio
 
 # Subscribe to Events
 
-- Subscribe events from SnapMDAdmin, and provider secret and callback URL
+- Subscribe events from VirTrialAdmin, and provider secret and callback URL
 
 ![](https://static.slab.com/prod/uploads/mxclnads/posts/images/H4jHYBh1tpHsZp_3AK0_gAlA.png)
 

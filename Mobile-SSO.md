@@ -1,6 +1,6 @@
 # Purpose
 
-The Mobile SSO module is used to ensure that mobile apps can connect to the SnapMD system with the proper security and authentication protocols.
+The Mobile SSO module is used to ensure that mobile apps can connect to the VirTrial system with the proper security and authentication protocols.
 
 ![Mobile SSO diagram](mobileSSO.png)
 
@@ -10,7 +10,7 @@ The mobile application can be launched with the following URL: snapmdconnectedca
 
 Mobile SSO incorporates three different processes: SSO authentication, registration, and password reset capability.
 
-The client must implement these capabilities as their own custom API endpoints, which extend the capabilities of the SnapMD system specifically for that client. The names and strutures of the endpoints do not need to follow a specific pattern or naming convention, but they do need to implement certain things in order to work with the SnapMD system properly. Those specific things are listed in the following sections.
+The client must implement these capabilities as their own custom API endpoints, which extend the capabilities of the VirTrial system specifically for that client. The names and strutures of the endpoints do not need to follow a specific pattern or naming convention, but they do need to implement certain things in order to work with the VirTrial system properly. Those specific things are listed in the following sections.
 
 All of the following endpoints must be public, and return publicly available HTTP statuses for both successful and erroneous execution.
 
@@ -20,12 +20,12 @@ In order to implement proper SSO authentication, a client must be able to do the
 
 1. Authenticate a user and generate a JWT (JSON Web Token) if authentication is successful.
 2. If the authentication is not successful, an error status should be returned.
-3. The JWT should be used to call the SnapMD Account Management and SSO API in order to retrieve an access token.
+3. The JWT should be used to call the VirTrial Account Management and SSO API in order to retrieve an access token.
 4. If an access token cannot be retrieved, an error status should be returned.
 
 The SSO authentication endpoint requires two critical fields, "Email" and "Password". "Email" is the user's email address, and "Password" is the user's password to get into the system.
 
-The critical information needed to log into the SnapMD system is all of the following:
+The critical information needed to log into the VirTrial system is all of the following:
 
 1. The client's base URL
 2. The client hospital ID
@@ -34,7 +34,7 @@ The critical information needed to log into the SnapMD system is all of the foll
 
 It is usually best to implement these pieces as part of a single object, but that is not required.
 
-The SnapMD API function GetUserToken() should be used to retrieve a SnapMD system access token.
+The VirTrial API function GetUserToken() should be used to retrieve a VirTrial system access token.
 
 ```
     //patientBearerToken 
@@ -52,7 +52,7 @@ The SnapMD API function GetUserToken() should be used to retrieve a SnapMD syste
 In order to implement proper SSO registration, a client must be able to do the following:
 
 1. Register a user on the client system.
-2. If the client system registration is successful, it should use the Administrative Functions API to register a user in the SnapMD system.
+2. If the client system registration is successful, it should use the Administrative Functions API to register a user in the VirTrial system.
 3. If the registration is not successful, an error status should be returned.
 
 The following fields are required to be given to the endpoint for registering a user. These fields may be contained inside an object, but it is not essential for them to be.
@@ -65,7 +65,7 @@ The following fields are required to be given to the endpoint for registering a 
 6. Gender
 7. Password
 
-The SnapMD API function RegisterPatient() should be used to actually register the patient. Since this makes a significant change to the SnapMD system, administrative privileges in the SnapMD system are required to run this endpoint. This applies even though the implementation of the endpoint is specific to a client.
+The VirTrial API function RegisterPatient() should be used to actually register the patient. Since this makes a significant change to the VirTrial system, administrative privileges in the VirTrial system are required to run this endpoint. This applies even though the implementation of the endpoint is specific to a client.
 
 Once registration is complete, a user token is returned, similar to how the authentication endpoint (described above) works.
 
@@ -114,7 +114,7 @@ public IAuthResponse Login(LoginModel model)
 		return new AuthResponse(false, "User Name or Password is invalid.");
 	}
 
-	// Log in the admin user with SnapMD.
+	// Log in the admin user with VirTrial.
 	// If the token isn't valid, return an error.
 	var token = _tokenApi.GetToken(adminUserName, adminPassword, UserType.Clinician);
 	if (string.IsNullOrWhiteSpace(token))
@@ -143,7 +143,7 @@ public IAuthResponse Login(LoginModel model)
 	// Create the SSO token (JWT).
 	var jwtToken = BuildToken(patientName, model.Email, "patient");
 
-	// Get an authentication bearer token from SnapMD.
+	// Get an authentication bearer token from VirTrial.
 	var patientBearerToken = _tokenApi.GetToken(jwtToken);
 
 	// If an error occurred obtaining the authentication bearer token, return the error.
@@ -186,7 +186,7 @@ public IAuthResponse Register(RegistrationModel model)
 	// Create the SSO token (JWT).
 	var jwtToken = BuildToken(patientName, model.Email, "patient");
 
-	// Get an authentication bearer token from SnapMD.
+	// Get an authentication bearer token from VirTrial.
 	var patientBearerToken = _tokenApi.GetToken(jwtToken);
 
 	// If an error occurred obtaining the authentication bearer token, return the error.

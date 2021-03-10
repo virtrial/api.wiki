@@ -2,7 +2,7 @@
 
 ### Secured Session Option `op`
 1. You will need a secret key for AES encryption. The key size must be 16bytes. 
-2. This value should be shared with SnapMD admin to be updated in `SSO Session Option Secret` field for your account.
+2. This value should be shared with VirTrial admin to be updated in `SSO Session Option Secret` field for your account.
 3. Generate a 16-byte unique id to pass as `jti` in the JWT claims.
 
 For example:

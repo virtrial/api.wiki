@@ -1,6 +1,6 @@
 ## Managing Rules
 
-The SnapMD system uses the rules to allow or disallow certain user activities, such as patient registration or patient visibility. Rules can be added, edited, or removed.
+The VirTrial system uses the rules to allow or disallow certain user activities, such as patient registration or patient visibility. Rules can be added, edited, or removed.
 
 To see your rules, you can request a list of rules stored in the system.
 

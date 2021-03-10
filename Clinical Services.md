@@ -15,7 +15,7 @@ Any endpoints that handle administrative functions are listed under the "Adminis
 
 ### Using E-Prescriptions
 
-E-Prescriptions are enabled for some clients, and the SnapMD system records login credentials for these external systems.
+E-Prescriptions are enabled for some clients, and the VirTrial system records login credentials for these external systems.
 
 1. Use __*GET* v2/clinicians/eprescription__ to get a physician's login data for E-Prescriptions.
 2. Use __*POST* v2/integrations/eprescription/ssocontext__ to add or change a physician's login data for E-Prescriptions.

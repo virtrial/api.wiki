@@ -1,6 +1,6 @@
 ## Steps to Create and Update Patient and Patient Profile
 
-#### 1. Create access token with SnapMD issued credential, which has proper permissions 
+#### 1. Create access token with VirTrial issued credential, which has proper permissions 
 * Call `Token API` to create access token
 ```
 POST v3/auth/user-sessions

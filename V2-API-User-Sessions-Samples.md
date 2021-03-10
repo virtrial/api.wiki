@@ -3,13 +3,13 @@
 #### _The information below is intended ONLY for those clients that are currently using the `*deprecated*` *POST* `v2/account/token` API._
 
 
-#### The most recent version of the `Token API` can be found [here](https://github.com/SnapMD/virtualcare-api-docs/wiki/V3-API-User-Sessions)
+#### The most recent version of the `Token API` can be found [here](https://github.com/VirTrial/virtualcare-api-docs/wiki/V3-API-User-Sessions)
 
 -----
 
 *POST* `v2/account/token`
 
-#### 1. Create access token with SnapMD issued credential, which has proper permissions 
+#### 1. Create access token with VirTrial issued credential, which has proper permissions 
 * Call `Token API` to create access token
 ```
 POST v2/account/token

@@ -73,7 +73,7 @@ Patients can be authorized to see other patients' information (such as dependent
 
 ## Deactivating a Patient
 
-Use __*DELETE* v2/admin/patients/{id}__ to deactivate a patient. This does not remove the patient from the SnapMD system, but it sets its status to "Inactive." This endpoint requires administrative privileges.
+Use __*DELETE* v2/admin/patients/{id}__ to deactivate a patient. This does not remove the patient from the VirTrial system, but it sets its status to "Inactive." This endpoint requires administrative privileges.
 
 ## Dependents
 

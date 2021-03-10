@@ -84,7 +84,7 @@ Use __*POST*__ on the following endpoints to create a patient or dependent.
   *POST* `v2/admin/patient/{patientId}/dependent`
 ## Deactivating a Patient
 
-Use *DELETE* `v2/admin/patients/{id}` to deactivate a patient. This does not remove the patient from the SnapMD system, but it sets its status to "Inactive." This endpoint requires administrative privileges.
+Use *DELETE* `v2/admin/patients/{id}` to deactivate a patient. This does not remove the patient from the VirTrial system, but it sets its status to "Inactive." This endpoint requires administrative privileges.
 
 ## Dependents
 
