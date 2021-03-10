@@ -1,0 +1,23 @@
+**Contents**
+* [Getting Started](Getting-Started)
+* [Get and Update Patient Profile and Medical History](Get-and-Update-Patient-Profile-and-Medical-History)
+* [Single Sign-On](Single-Sign-On)
+  * [C# Example](SSO-Example-C-Sharp)
+  * [PHP Example](SSO-Example-PHP)
+  * [Python Example](SSO-Example-Python)
+  * [Mobile SSO](Mobile-SSO)
+  * [Additional Options](SSO-Secured-Session-Option-and-Language-Parameters)
+* [Utility Calls](Utility-Calls)
+* [Patient Management](Patient-Management)
+* [Staff Management](Staff-Management)
+* [Group API](Group-API)
+* [Organization Location API](Organization-Location-API)
+* [Scheduling Appointments](V3-API-Appointments-and-Scheduling)
+* [Availability Blocks](Availability-Blocks-API)
+* V3 API
+  * [User Sessions](V3-API-User-Sessions)
+  * [Appointments](V3-API-Get-Appointment-By-ID)
+  * [Consultations](V3-API-Consultations)
+* Webhooks
+  * [Event Notification](Event-Notification)
+  * [Consultation Fee](Consultation-Fee-Webhook)
