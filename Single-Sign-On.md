@@ -10,7 +10,7 @@ The SSO process with JWT uses asymmetrical authentication.
 
 VirTrial must have an account set up for a specific user before that user may implement SSO. Usually, this account can be set up, for a patient or staff (clinician or admin), via the VirTrial API. See the API area pages for [patients](Patients) and [hospital staff](Hospitals-and-Staff) pages for details.
 
-To set up SSO for a user's site, VirTrial requires the public half of a 2018 RSA key pair and the issuer name the site uses in its JWT data. Instructions for both of these will be provided when VirTrial receives an SSO request.
+To set up SSO for a user's site, VirTrial requires the public half of a [2018 RSA key pair](Creating-A-Key-Pair-For-SSO) and the issuer name the site uses in its JWT data. Instructions for both of these will be provided when VirTrial receives an SSO request.
 
 The key pair ensures that a login request comes from a known server by signing it cryptographically. The issuer name matches a site's login request to its public key, which VirTrial has on file. These measures prevent an attacker from tampering with JWT data.
 
