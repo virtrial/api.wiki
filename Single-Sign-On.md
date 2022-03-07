@@ -24,7 +24,7 @@ VirTrial validates the following fields in JWT:
 
 * **jti** (string): A unique identifier for the JWT.  Should be in GUID format if [Secured Session Option](SSO-Secured-Session-Option-and-Language-Parameters) is included.
 * **email** (string): The e-mail address for the user. This is used to identify the account in the VirTrial system.
-* **role** (string): The role of the user to be logged on. Currently, "study_participant", "site_staff", "cra" are supported.
+* **role** (string): The role of the user to be logged on. Currently, "study_participant", "site_staff", "study_monitor" are supported.
 * **iss** (string): The issuer. This should be the issuer name that you verified with VirTrial support when setting up SSO.
 * **aud** (string): The audience for this token. It should always be "virtrial".
 * **exp** (integer): A timestamp ([UNIX time](https://en.wikipedia.org/wiki/Unix_time)) indicating a time after which the token should be considered invalid. VirTrial recommends that it be the current time plus 5-15 minutes. Longer expiration periods can be used in the sandbox for troubleshooting.
