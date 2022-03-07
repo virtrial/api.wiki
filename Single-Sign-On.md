@@ -39,8 +39,8 @@ The JWT library, from the data provided by the client, generates a string of cha
 
 This token is combined with a client's web site address to create the login URL that the user will access. The formats are:
 
-* Patient access: `https://DOMAIN/customer.access?jwt=TOKEN[&page=selfscheduling&searchtext=PROVIDER_NAME&op=SECURED_SESSION_OPTION&language=[en|en-GB|es|es-MX]]`
-* Clinician access: `https://DOMAIN/clinician.access?jwt=TOKEN`
-* Admin access: `https://DOMAIN/admin.access?jwt=TOKEN`
+* Study Participant access: `https://DOMAIN/study_participant.access?jwt=TOKEN[&page=selfscheduling&searchtext=PROVIDER_NAME&op=SECURED_SESSION_OPTION&language=[en|en-GB|es|es-MX]]`
+* Site Staff access: `https://DOMAIN/site_staff.access?jwt=TOKEN`
+* Study Monitor access: `https://DOMAIN/study_monitor.access?jwt=TOKEN`
 
 In the above URLs, "DOMAIN" is the domain for the client site and TOKEN is the JWT token created for the user. Redirect the user to this login URL or provide a clickable link, and the user will be taken to their homepage in the VirTrial system.  The Patient access URL may contain optional parameters for target page and search text as part of redirect.
