@@ -19,9 +19,9 @@ You will need to provide the content in "public.key" to us.
 
 Using Windows PowerShell
 
-The following code creates a new 2048-bit RSA key and prints out the XML structure for both the private and public key. For ease of use, you can also download a PowerShell script that will create and save the keys in files for your use.
+The following code creates a new 4096-bit RSA key and prints out the XML structure for both the private and public key. For ease of use, you can also download a PowerShell script that will create and save the keys in files for your use.
 ```
-$rsa = New-Object System.Security.Cryptography.RSACryptoServiceProvider -ArgumentList 2048
+$rsa = New-Object System.Security.Cryptography.RSACryptoServiceProvider -ArgumentList 4096
 $rsa.toXmlString($true)
 $rsa.ToXmlString($false)
 ```
